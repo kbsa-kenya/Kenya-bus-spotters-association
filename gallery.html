@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Gallery - KBSA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="flag"></div>
+                <div>
+                    <h1>KBSA <span>Kenya Bus Spotters Association</span></h1>
+                </div>
+            </div>
+            <div class="header-actions">
+                <a href="join.html" class="btn btn-primary">Join KBSA</a>
+                <a href="login.html" class="btn btn-secondary">Member Login</a>
+                <span class="user-icon">👤</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-content">
+            <a href="index.html">Home</a>
+            <a href="gallery.html" class="active">Bus Gallery</a>
+            <a href="leagues.html">Leagues</a>
+            <a href="liveries.html">Liveries</a>
+            <a href="routes.html">Routes</a>
+            <a href="news.html">News</a>
+            <a href="about.html">About KBSA</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Bus Gallery</h1>
+        <p>Explore the finest bus photography from across Kenya</p>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="content-section">
+        <div class="filter-bar">
+            <div class="filter-group">
+                <label for="company-filter">Company:</label>
+                <select id="company-filter">
+                    <option value="all">All Companies</option>
+                    <option value="modern-coast">Modern Coast</option>
+                    <option value="ena-coach">Ena Coach</option>
+                    <option value="classic">Classic</option>
+                    <option value="coast-bus">Coast Bus</option>
+                    <option value="mash">Mash</option>
+                    <option value="guardian">Guardian</option>
+                    <option value="easy-coach">Easy Coach</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="route-filter">Route:</label>
+                <select id="route-filter">
+                    <option value="all">All Routes</option>
+                    <option value="nairobi-mombasa">Nairobi - Mombasa</option>
+                    <option value="nairobi-kisumu">Nairobi - Kisumu</option>
+                    <option value="nairobi-eldoret">Nairobi - Eldoret</option>
+                    <option value="nairobi-nakuru">Nairobi - Nakuru</option>
+                    <option value="mombasa-malindi">Mombasa - Malindi</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <label for="date-filter">Date:</label>
+                <select id="date-filter">
+                    <option value="all">All Time</option>
+                    <option value="today">Today</option>
+                    <option value="week">This Week</option>
+                    <option value="month">This Month</option>
+                    <option value="year">This Year</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <button class="btn btn-primary">Apply Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <section class="content-section">
+        <div class="gallery-container">
+            <!-- Photo Card 1 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Ena Coach Scania</h3>
+                    <p class="photo-meta">
+                        <span>📷 by EvanKE</span>
+                        <span>📍 Nairobi</span>
+                    </p>
+                    <p class="photo-date">December 20, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 45</span>
+                        <span>⭐ 32 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 2 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Modern Coast Express</h3>
+                    <p class="photo-meta">
+                        <span>📷 by ShutterKing</span>
+                        <span>📍 Mombasa Road</span>
+                    </p>
+                    <p class="photo-date">December 19, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 38</span>
+                        <span>⭐ 28 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 3 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Classic Coach Luxury</h3>
+                    <p class="photo-meta">
+                        <span>📷 by Mwangi254</span>
+                        <span>📍 Thika Road</span>
+                    </p>
+                    <p class="photo-date">December 18, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 52</span>
+                        <span>⭐ 35 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 4 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Guardian Angel Traveller</h3>
+                    <p class="photo-meta">
+                        <span>📷 by BusHunter</span>
+                        <span>📍 Nairobi CBD</span>
+                    </p>
+                    <p class="photo-date">December 17, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 41</span>
+                        <span>⭐ 30 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 5 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Easy Coach Premium</h3>
+                    <p class="photo-meta">
+                        <span>📷 by LensKenya</span>
+                        <span>📍 Nakuru</span>
+                    </p>
+                    <p class="photo-date">December 16, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 29</span>
+                        <span>⭐ 25 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 6 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Mash Poa Traveller</h3>
+                    <p class="photo-meta">
+                        <span>📷 by SamLens</span>
+                        <span>📍 Kisumu</span>
+                    </p>
+                    <p class="photo-date">December 15, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 36</span>
+                        <span>⭐ 27 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 7 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Coast Express Deluxe</h3>
+                    <p class="photo-meta">
+                        <span>📷 by CoastSpotter</span>
+                        <span>📍 Malindi</span>
+                    </p>
+                    <p class="photo-date">December 14, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 44</span>
+                        <span>⭐ 31 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 8 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Tahmeed Traveller</h3>
+                    <p class="photo-meta">
+                        <span>📷 by PhotoPro</span>
+                        <span>📍 Eldoret</span>
+                    </p>
+                    <p class="photo-date">December 13, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 33</span>
+                        <span>⭐ 26 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 9 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #ff6e7f 0%, #bfe9ff 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Mombasa Raha Luxury</h3>
+                    <p class="photo-meta">
+                        <span>📷 by EvanKE</span>
+                        <span>📍 Mombasa</span>
+                    </p>
+                    <p class="photo-date">December 12, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 48</span>
+                        <span>⭐ 33 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 10 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Prestige Shuttle</h3>
+                    <p class="photo-meta">
+                        <span>📷 by ShutterKing</span>
+                        <span>📍 Nairobi</span>
+                    </p>
+                    <p class="photo-date">December 11, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 39</span>
+                        <span>⭐ 29 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 11 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Simba Coach Express</h3>
+                    <p class="photo-meta">
+                        <span>📷 by Mwangi254</span>
+                        <span>📍 Nairobi</span>
+                    </p>
+                    <p class="photo-date">December 10, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 42</span>
+                        <span>⭐ 30 pts</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Photo Card 12 -->
+            <div class="photo-card">
+                <div class="photo-image" style="background: linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%);">
+                    <div class="photo-overlay">
+                        <button class="view-btn">View Full</button>
+                    </div>
+                </div>
+                <div class="photo-info">
+                    <h3>Spanish Traveller</h3>
+                    <p class="photo-meta">
+                        <span>📷 by BusHunter</span>
+                        <span>📍 Kisii</span>
+                    </p>
+                    <p class="photo-date">December 9, 2024</p>
+                    <div class="photo-stats">
+                        <span>❤️ 37</span>
+                        <span>⭐ 28 pts</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="pagination">
+            <button class="btn btn-secondary">« Previous</button>
+            <span class="page-numbers">
+                <span class="page-number active">1</span>
+                <span class="page-number">2</span>
+                <span class="page-number">3</span>
+                <span class="page-number">4</span>
+                <span class="page-number">5</span>
+            </span>
+            <button class="btn btn-primary">Next »</button>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Want to Submit Your Photos?</h2>
+            <p>Join KBSA today and share your bus spotting adventures with the community!</p>
+            <a href="join.html" class="btn btn-primary btn-large">Join Now for KES 400/Year ›</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="ethics.html">Spotting Ethics</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+            </div>
+            
+            <div class="social-links">
+                <div class="social-icon social-facebook">f</div>
+                <div class="social-icon social-instagram">📷</div>
+                <div class="social-icon social-twitter">🐦</div>
+                <div class="social-icon social-email">✉</div>
+            </div>
+
+            <div class="copyright">
+                © 2024 Kenya Bus Spotters Association. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        /* Gallery-specific styles */
+        .filter-bar {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            margin-bottom: 30px;
+        }
+
+        .filter-group {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .filter-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #2a2a2a;
+        }
+
+        .filter-group select {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .gallery-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .photo-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .photo-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .photo-image {
+            width: 100%;
+            height: 250px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .photo-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s;
+        }
+
+        .photo-card:hover .photo-overlay {
+            opacity: 1;
+        }
+
+        .view-btn {
+            background: white;
+            color: #2a2a2a;
+            padding: 10px 25px;
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .view-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .photo-info {
+            padding: 20px;
+        }
+
+        .photo-info h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #2a2a2a;
+        }
+
+        .photo-meta {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+        .photo-date {
+            font-size: 13px;
+            color: #999;
+            margin-bottom: 12px;
+        }
+
+        .photo-stats {
+            display: flex;
+            gap: 15px;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            margin: 40px 0;
+        }
+
+        .page-numbers {
+            display: flex;
+            gap: 10px;
+        }
+
+        .page-number {
+            padding: 8px 15px;
+            background: white;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .page-number:hover,
+        .page-number.active {
+            background: #d32f2f;
+            color: white;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-container {
+                grid-template-columns: 1fr;
+            }
+
+            .filter-bar {
+                flex-direction: column;
+            }
+
+            .filter-group {
+                width: 100%;
+            }
+        }
+    </style>
+</body>
+</html>

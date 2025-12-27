@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Your Photo - KBSA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="flag"></div>
+                <div>
+                    <h1>KBSA <span>Kenya Bus Spotters Association</span></h1>
+                </div>
+            </div>
+            <div class="header-actions">
+                <a href="join.html" class="btn btn-primary">Join KBSA</a>
+                <a href="login.html" class="btn btn-secondary">Member Login</a>
+                <span class="user-icon">👤</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-content">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Bus Gallery</a>
+            <a href="leagues.html">Leagues</a>
+            <a href="liveries.html">Liveries</a>
+            <a href="routes.html">Routes</a>
+            <a href="news.html">News</a>
+            <a href="about.html">About KBSA</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Submit Your Photo</h1>
+        <p>Share your bus spotting photos with the KBSA community</p>
+    </section>
+
+    <!-- Submission Requirements -->
+    <section class="content-section">
+        <div class="requirements-banner">
+            <h3>⚠️ Before You Submit</h3>
+            <div class="requirements-grid">
+                <div class="requirement-item">
+                    <span class="req-icon">✓</span>
+                    <div>
+                        <strong>Original Photos Only</strong>
+                        <p>You must be the photographer</p>
+                    </div>
+                </div>
+                <div class="requirement-item">
+                    <span class="req-icon">✓</span>
+                    <div>
+                        <strong>Ethics Compliance</strong>
+                        <p>Follow all KBSA spotting ethics</p>
+                    </div>
+                </div>
+                <div class="requirement-item">
+                    <span class="req-icon">✓</span>
+                    <div>
+                        <strong>High Quality</strong>
+                        <p>Clear, well-lit, and in focus</p>
+                    </div>
+                </div>
+                <div class="requirement-item">
+                    <span class="req-icon">✓</span>
+                    <div>
+                        <strong>Members Only</strong>
+                        <p>Active KBSA membership required</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Submission Form -->
+    <section class="content-section">
+        <div class="form-container">
+            <form action="#" method="POST" enctype="multipart/form-data" class="submission-form">
+                
+                <!-- Photo Upload Section -->
+                <div class="form-section">
+                    <h3>📸 Upload Your Photo</h3>
+                    
+                    <div class="upload-area">
+                        <div class="upload-icon">🖼️</div>
+                        <h4>Drag & Drop Your Photo Here</h4>
+                        <p>or click to browse</p>
+                        <input type="file" id="photo-upload" name="photo" accept="image/*" required>
+                        <div class="file-info">
+                            <small>Accepted formats: JPG, PNG, HEIC • Max size: 10MB • Min resolution: 1920x1080</small>
+                        </div>
+                    </div>
+
+                    <div class="preview-area" id="preview-area" style="display: none;">
+                        <img id="photo-preview" src="" alt="Preview">
+                        <button type="button" class="remove-photo" id="remove-photo">Remove Photo</button>
+                    </div>
+                </div>
+
+                <!-- Bus Information -->
+                <div class="form-section">
+                    <h3>🚌 Bus Information</h3>
+                    
+                    <div class="form-group">
+                        <label for="bus-company">Bus Company *</label>
+                        <select id="bus-company" name="bus-company" required>
+                            <option value="">Select bus company</option>
+                            <option value="modern-coast">Modern Coast</option>
+                            <option value="ena-coach">Ena Coach</option>
+                            <option value="classic">Classic Coach</option>
+                            <option value="coast-bus">Coast Bus</option>
+                            <option value="mash">Mash</option>
+                            <option value="guardian">Guardian Angel</option>
+                            <option value="easy-coach">Easy Coach</option>
+                            <option value="tahmeed">Tahmeed</option>
+                            <option value="spanish">Spanish</option>
+                            <option value="simba">Simba Coach</option>
+                            <option value="prestige">Prestige Shuttle</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group" id="other-company-group" style="display: none;">
+                        <label for="other-company">Specify Company Name</label>
+                        <input type="text" id="other-company" name="other-company" placeholder="Enter company name">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="bus-model">Bus Model/Make</label>
+                            <select id="bus-model" name="bus-model">
+                                <option value="">Select if known</option>
+                                <option value="scania">Scania</option>
+                                <option value="volvo">Volvo</option>
+                                <option value="isuzu">Isuzu</option>
+                                <option value="mercedes">Mercedes-Benz</option>
+                                <option value="hino">Hino</option>
+                                <option value="yutong">Yutong</option>
+                                <option value="fuso">Mitsubishi Fuso</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reg-number">Registration Number</label>
+                            <input type="text" id="reg-number" name="reg-number" placeholder="e.g., KBZ 123A (if visible)">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="livery-name">Livery/Design Name</label>
+                        <input type="text" id="livery-name" name="livery-name" placeholder="e.g., Black Panther, Sunrays Parrot">
+                        <small>If the bus has a special livery or nickname</small>
+                    </div>
+                </div>
+
+                <!-- Location & Date -->
+                <div class="form-section">
+                    <h3>📍 Location & Date</h3>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="location">Location *</label>
+                            <input type="text" id="location" name="location" required placeholder="e.g., Nairobi CBD, Mombasa Road">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="county">County *</label>
+                            <select id="county" name="county" required>
+                                <option value="">Select county</option>
+                                <option value="nairobi">Nairobi</option>
+                                <option value="mombasa">Mombasa</option>
+                                <option value="kisumu">Kisumu</option>
+                                <option value="nakuru">Nakuru</option>
+                                <option value="uasin-gishu">Uasin Gishu</option>
+                                <option value="kiambu">Kiambu</option>
+                                <option value="kilifi">Kilifi</option>
+                                <option value="machakos">Machakos</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="route">Route (if known)</label>
+                            <input type="text" id="route" name="route" placeholder="e.g., Nairobi - Mombasa">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="photo-date">Date Photo Taken *</label>
+                            <input type="date" id="photo-date" name="photo-date" required>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Description & Tags -->
+                <div class="form-section">
+                    <h3>📝 Description & Tags</h3>
+                    
+                    <div class="form-group">
+                        <label for="description">Photo Description</label>
+                        <textarea id="description" name="description" rows="4" placeholder="Describe what makes this photo special, any interesting details, or the story behind it..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Photo Tags (select all that apply)</label>
+                        <div class="checkbox-grid">
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="tags[]" value="night-shot">
+                                <span>Night Shot</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="tags[]" value="action">
+                                <span>Action/Motion</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="tags[]" value="rare">
+                                <span>Rare Bus</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="tags[]" value="vintage">
+                                <span>Vintage/Classic</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="tags[]" value="new-livery">
+                                <span>New Livery</span>
+                            </label>
+                            <label class="checkbox-item">
+                                <input type="checkbox" name="tags[]" value="scenic">
+                                <span>Scenic Background</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Challenge Submission -->
+                <div class="form-section">
+                    <h3>🏆 Challenge Submission (Optional)</h3>
+                    
+                    <div class="challenge-option">
+                        <input type="checkbox" id="challenge-entry" name="challenge-entry">
+                        <label for="challenge-entry">
+                            <strong>Submit this photo for the current challenge: Scania Week</strong>
+                            <p>Compete for the top spot in this week's challenge and earn bonus points!</p>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Ethics Compliance -->
+                <div class="form-section">
+                    <h3>✓ Ethics Compliance Declaration</h3>
+                    
+                    <div class="ethics-checklist">
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="ethics[]" value="original" required>
+                            <span>This is my original photograph</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="ethics[]" value="public-space" required>
+                            <span>Photo taken in public space only</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="ethics[]" value="no-obstruction" required>
+                            <span>No operations were obstructed</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="ethics[]" value="no-harassment" required>
+                            <span>No harassment of crew or passengers</span>
+                        </label>
+                        <label class="checkbox-item">
+                            <input type="checkbox" name="ethics[]" value="delayed-posting" required>
+                            <span>I understand photos may be posted with delay</span>
+                        </label>
+                    </div>
+
+                    <div class="ethics-note">
+                        <p><strong>Note:</strong> All submissions are reviewed for ethics compliance. Photos violating our guidelines will be rejected. <a href="ethics.html" target="_blank">Read full ethics guidelines</a></p>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-submit-section">
+                    <button type="submit" class="form-submit">Submit Photo for Review</button>
+                    <p class="form-note">
+                        Your photo will be reviewed within 48 hours. You'll receive a notification once it's approved.
+                    </p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Submission Tips -->
+    <section class="content-section">
+        <div class="content-box">
+            <h2>📋 Photo Submission Tips</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">💡</div>
+                    <h4>Lighting Matters</h4>
+                    <p>Shoot during golden hours (early morning or late afternoon) for best results. Avoid harsh midday sun.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">📐</div>
+                    <h4>Composition</h4>
+                    <p>Frame the entire bus in the shot. Use the rule of thirds for more dynamic compositions.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🎯</div>
+                    <h4>Focus on Details</h4>
+                    <p>Capture unique liveries, special features, or interesting angles that tell a story.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🚫</div>
+                    <h4>Safety First</h4>
+                    <p>Never put yourself or others at risk. Don't photograph from dangerous positions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="ethics.html">Spotting Ethics</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+            </div>
+            
+            <div class="social-links">
+                <div class="social-icon social-facebook">f</div>
+                <div class="social-icon social-instagram">📷</div>
+                <div class="social-icon social-twitter">🐦</div>
+                <div class="social-icon social-email">✉</div>
+            </div>
+
+            <div class="copyright">
+                © 2024 Kenya Bus Spotters Association. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <style>
+        /* Submit page specific styles */
+        .requirements-banner {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+
+        .requirements-banner h3 {
+            font-size: 24px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .requirements-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .requirement-item {
+            display: flex;
+            gap: 15px;
+            align-items: flex-start;
+            background: rgba(255,255,255,0.1);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .req-icon {
+            font-size: 24px;
+            background: rgba(255,255,255,0.2);
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .requirement-item strong {
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .requirement-item p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .upload-area {
+            border: 3px dashed #ddd;
+            border-radius: 8px;
+            padding: 50px 20px;
+            text-align: center;
+            background: #f9f9f9;
+            cursor: pointer;
+            transition: all 0.3s;
+            position: relative;
+        }
+
+        .upload-area:hover {
+            border-color: #d32f2f;
+            background: #fff;
+        }
+
+        .upload-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        .upload-area h4 {
+            font-size: 20px;
+            margin-bottom: 10px;
+            color: #2a2a2a;
+        }
+
+        .upload-area p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .upload-area input[type="file"] {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        .file-info {
+            margin-top: 20px;
+        }
+
+        .file-info small {
+            color: #999;
+            font-size: 13px;
+        }
+
+        .preview-area {
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        .preview-area img {
+            max-width: 100%;
+            max-height: 400px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .remove-photo {
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #f44336;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+
+        .remove-photo:hover {
+            background: #d32f2f;
+        }
+
+        .checkbox-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 12px;
+            background: #f9f9f9;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .checkbox-item:hover {
+            background: #f0f0f0;
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+        }
+
+        .challenge-option {
+            display: flex;
+            gap: 15px;
+            padding: 20px;
+            background: #fff8f0;
+            border: 2px solid #ff9800;
+            border-radius: 8px;
+            align-items: flex-start;
+        }
+
+        .challenge-option input[type="checkbox"] {
+            margin-top: 3px;
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+            flex-shrink: 0;
+        }
+
+        .challenge-option label {
+            cursor: pointer;
+        }
+
+        .challenge-option strong {
+            display: block;
+            color: #2a2a2a;
+            margin-bottom: 8px;
+        }
+
+        .challenge-option p {
+            color: #666;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        .ethics-checklist {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .ethics-checklist .checkbox-item {
+            background: white;
+            border: 2px solid #eee;
+        }
+
+        .ethics-note {
+            background: #f9f9f9;
+            padding: 15px;
+            border-left: 4px solid #d32f2f;
+            border-radius: 4px;
+        }
+
+        .ethics-note p {
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        .ethics-note a {
+            color: #d32f2f;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .ethics-note a:hover {
+            text-decoration: underline;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .tip-card {
+            padding: 25px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .tip-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .tip-card h4 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #2a2a2a;
+        }
+
+        .tip-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .requirements-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .checkbox-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .tips-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .upload-area {
+                padding: 30px 15px;
+            }
+
+            .upload-icon {
+                font-size: 48px;
+            }
+        }
+    </style>
+
+    <script>
+        // Show/hide other company field
+        document.getElementById('bus-company').addEventListener('change', function() {
+            const otherGroup = document.getElementById('other-company-group');
+            if (this.value === 'other') {
+                otherGroup.style.display = 'block';
+            } else {
+                otherGroup.style.display = 'none';
+            }
+        });
+
+        // Photo preview functionality
+        const photoUpload = document.getElementById('photo-upload');
+        const previewArea = document.getElementById('preview-area');
+        const photoPreview = document.getElementById('photo-preview');
+        const removePhoto = document.getElementById('remove-photo');
+
+        photoUpload.addEventListener('change', function(e) {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    photoPreview.src = e.target.result;
+                    previewArea.style.display = 'block';
+                }
+                reader.readAsDataURL(file);
+            }
+        });
+
+        removePhoto.addEventListener('click', function() {
+            photoUpload.value = '';
+            previewArea.style.display = 'none';
+            photoPreview.src = '';
+        });
+    </script>
+</body>
+</html>

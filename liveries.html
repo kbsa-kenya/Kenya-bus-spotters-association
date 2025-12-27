@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liveries & Designs - KBSA</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <div class="logo">
+                <div class="flag"></div>
+                <div>
+                    <h1>KBSA <span>Kenya Bus Spotters Association</span></h1>
+                </div>
+            </div>
+            <div class="header-actions">
+                <a href="join.html" class="btn btn-primary">Join KBSA</a>
+                <a href="login.html" class="btn btn-secondary">Member Login</a>
+                <span class="user-icon">👤</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-content">
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Bus Gallery</a>
+            <a href="leagues.html">Leagues</a>
+            <a href="liveries.html" class="active">Liveries</a>
+            <a href="routes.html">Routes</a>
+            <a href="news.html">News</a>
+            <a href="about.html">About KBSA</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Liveries & Designs</h1>
+        <p>Celebrating the vibrant colors and creative designs of Kenya's bus industry</p>
+    </section>
+
+    <!-- Introduction -->
+    <section class="content-section">
+        <div class="content-box">
+            <h2>About Bus Liveries</h2>
+            <p>Bus liveries are the unique color schemes, patterns, and designs that make each bus company recognizable. In Kenya, bus liveries are bold, creative, and often tell a story about the company's identity, values, or regional heritage. From sleek modern designs to vibrant traditional patterns, Kenya's bus liveries are a moving art gallery on our highways.</p>
+            
+            <div class="livery-stats">
+                <div class="livery-stat">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Documented Liveries</div>
+                </div>
+                <div class="livery-stat">
+                    <div class="stat-number">30+</div>
+                    <div class="stat-label">Bus Companies</div>
+                </div>
+                <div class="livery-stat">
+                    <div class="stat-number">100+</div>
+                    <div class="stat-label">Unique Designs</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="content-section">
+        <div class="livery-filter">
+            <div class="filter-group">
+                <label for="company-filter">Company:</label>
+                <select id="company-filter">
+                    <option value="all">All Companies</option>
+                    <option value="modern-coast">Modern Coast</option>
+                    <option value="ena-coach">Ena Coach</option>
+                    <option value="classic">Classic Coach</option>
+                    <option value="mash">Mash</option>
+                    <option value="guardian">Guardian</option>
+                    <option value="easy-coach">Easy Coach</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="style-filter">Style:</label>
+                <select id="style-filter">
+                    <option value="all">All Styles</option>
+                    <option value="modern">Modern</option>
+                    <option value="traditional">Traditional</option>
+                    <option value="classic">Classic</option>
+                    <option value="custom">Custom</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="color-filter">Primary Color:</label>
+                <select id="color-filter">
+                    <option value="all">All Colors</option>
+                    <option value="blue">Blue</option>
+                    <option value="red">Red</option>
+                    <option value="green">Green</option>
+                    <option value="yellow">Yellow</option>
+                    <option value="multi">Multi-color</option>
+                </select>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Liveries -->
+    <section class="content-section">
+        <h2 class="section-title">Featured Liveries</h2>
+        <div class="livery-grid">
+            <!-- Livery Card 1 -->
+            <div class="livery-card">
+                <div class="livery-image" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);">
+                    <div class="livery-badge special">Special Edition</div>
+                </div>
+                <div class="livery-details">
+                    <h3>"Black Panther"</h3>
+                    <p class="company-name">Empress Coaches</p>
+                    <div class="livery-colors">
+                        <span class="color-dot" style="background: #000;"></span>
+                        <span class="color-dot" style="background: #8b00ff;"></span>
+                        <span class="color-dot" style="background: #ff00ff;"></span>
+                    </div>
+                    <p class="livery-description">Sleek black base with purple and pink accents. One of Kenya's most photographed buses.</p>
+                    <div class="livery-tags">
+                        <span class="tag">Modern</span>
+                        <span class="tag">Night Style</span>
+                        <span class="tag">Premium</span>
+                    </div>
+                    <div class="livery-stats-mini">
+                        <span>📸 245 Photos</span>
+                        <span>⭐ Rare</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Livery Card 2 -->
+            <div class="livery-card">
+                <div class="livery-image" style="background: linear-gradient(135deg, #ff6b35 0%, #f7931e 50%, #fdc500 100%);">
+                    <div class="livery-badge popular">Most Popular</div>
+                </div>
+                <div class="livery-details">
+                    <h3>"Sunrays Parrot"</h3>
+                    <p class="company-name">Sunrays Express</p>
+                    <div class="livery-colors">
+                        <span class="color-dot" style="background: #ff6b35;"></span>
+                        <span class="color-dot" style="background: #fdc500;"></span>
+                        <span class="color-dot" style="background: #00b4d8;"></span>
+                    </div>
+                    <p class="livery-description">Vibrant orange, yellow, and blue tropical design inspired by coastal parrots.</p>
+                    <div class="livery-tags">
+                        <span class="tag">Colorful</span>
+                        <span class="tag">Coastal</span>
+                        <span class="tag">Traditional</span>
+                    </div>
+                    <div class="livery-stats-mini">
+                        <span>📸 382 Photos</span>
+                        <span>⭐ Common</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Livery Card 3 -->
+            <div class="livery-card">
+                <div class="livery-image" style="background: linear-gradient(135deg, #00509e 0%, #003f88 100%);">
+                </div>
+                <div class="livery-details">
+                    <h3>"Blue Guardian"</h3>
+                    <p class="company-name">Guardian Angel</p>
+                    <div class="livery-colors">
+                        <span class="color-dot" style="background: #00509e;"></span>
+                        <span class="color-dot" style="background: #fff;"></span>
+                        <span class="color-dot" style="background: #ffd700;"></span>
+                    </div>
+                    <p class="livery-description">Deep blue with white and gold angel wing motifs. Classic and elegant.</p>
+                    <div class="livery-tags">
+                        <span class="tag">Classic</span>
+                        <span class="tag">Elegant</span>
+                    </div>
+                    <div class="livery-stats-mini">
+                        <span>📸 298 Photos</span>
+                        <span>⭐ Common</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Livery Card 4 -->
+            <div class="livery-card">
+                <div class="livery-image" style="background: linear-gradient(135deg, #dc143c 0%, #8b0000 100%);">
+                </div>
+                <div class="livery-details">
+                    <h3>"Classic Red"</h3>
+                    <p class="company-name">Classic Coach</p>
+                    <div class="livery-colors">
+                        <span class="color-dot" style="background: #dc143c;"></span>
+                        <span class="color-dot" style="background: #fff;"></span>
+                        <span class="color-dot" style="background: #000;"></span>
+                    </div>
+                    <p class="livery-description">Bold crimson red with white stripes and black accents. Timeless design.</p>
+                    <div class="livery-tags">
+                        <span class="tag">Classic</span>
+                        <span class="tag">Bold</span>
+                    </div>
+                    <div class="livery-stats-mini">
+                        <span>📸 415 Photos</span>
+                        <span>⭐ Very Common</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Livery Card 5 -->
+            <div class="livery-card">
+                <div class="livery-image" style="background: linear-gradient(135deg, #2ecc71 0%, #27ae60 50%, #16a085 100%);">
+                </div>
+                <div class="livery-details">
+                    <h3>"Green Cruiser"</h3>
+                    <p class="company-name">Easy Coach</p>
+                    <div class="livery-colors">
+                        <span class="color-dot" style="background: #2ecc71;"></span>
+                        <span class="color-dot" style="background: #fff;"></span>
+                    </div>
+                    <p class="livery-description">Fresh green with clean white graphics. Modern and eco-friendly aesthetic.</p>
+                    <div class="livery-tags">
+                        <span class="tag">Modern</span>
+                        <span class="tag">Clean</span>
+                    </div>
+                    <div class="livery-stats-mini">
+                        <span>📸 356 Photos</span>
+                        <span>⭐ Common</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Livery Card 6 -->
+            <div class="livery-card">
+                <div class="livery-image" style="background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 50%, #6c3483 100%);">
+                    <div class="livery-badge new">New Design</div>
+                </div>
+                <div class="livery-details">
+                    <h3>"Purple Royale"</h3>
+                    <p class="company-name">Tahmeed Coaches</p>
+                    <div class="livery-colors">
+                        <span class="color-dot" style="background: #9b59b6;"></span>
+                        <span class="color-dot" style="background: #ffd700;"></span>
+                        <span class="color-dot" style="background: #fff;"></span>
+                    </div>
+                    <p class="livery-description">Regal purple with gold trim. Premium luxury bus design.</p>
+                    <div class="livery-tags">
+                        <span class="tag">Luxury</span>
+                        <span class="tag">Modern</span>
+                    </div>
+                    <div class="livery-stats-mini">
+                        <span>📸 127 Photos</span>
+                        <span>⭐ Rare</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Livery Card 7 -->
+            <div class="livery-card">
+                <div class="livery-image" style="background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);">
+                </div>
+                <div class="livery-details">
+                    <h3>"Mash Red Wave"</h3>
+                    <p class="company-name">Mash Poa</p>
+                    <div class="livery-colors">
+                        <span class="color-dot" style="background: #e74c3c;"></span>
+                        <span class="color-dot" style="background: #fff;"></span>
+                        <span class="color-dot" style="background: #000;"></span>
+                    </div>
+                    <p class="livery-description">Striking red with dynamic white wave patterns. Energetic and bold.</p>
+                    <div class="livery-tags">
+                        <span class="tag">Dynamic</span>
+                        <span class="tag">Bold</span>
+                    </div>
+                    <div class="livery-stats-mini">
+                        <span>📸 289 Photos</span>
+                        <span>⭐ Common</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Livery Card 8 -->
+            <div class="livery-card">
+                <div class="livery-image" style="background: linear-gradient(135deg, #3498db 0%, #2980b9 50%, #1abc9c 100%);">
+                </div>
+                <div class="livery-details">
+                    <h3>"Ocean Blue"</h3>
+                    <p class="company-name">Coast Bus</p>
+                    <div class="livery-colors">
+                        <span class="color-dot" style="background: #3498db;"></span>
+                        <span class="color-dot" style="background: #1abc9c;"></span>
+                        <span class="color-dot" style="background: #fff;"></span>
+                    </div>
+                    <p class="livery-description">Cool blue-turquoise gradient reminiscent of coastal waters.</p>
+                    <div class="livery-tags">
+                        <span class="tag">Coastal</span>
+                        <span class="tag">Gradient</span>
+                    </div>
+                    <div class="livery-stats-mini">
+                        <span>📸 334 Photos</span>
+                        <span>⭐ Common</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Livery Card 9 -->
+            <div class="livery-card">
+                <div class="livery-image" style="background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);">
+                </div>
+                <div class="livery-details">
+                    <h3>"Golden Traveller"</h3>
+                    <p class="company-name">Spanish Coach</p>
+                    <div class="livery-colors">
+                        <span class="color-dot" style="background: #f39c12;"></span>
+                        <span class="color-dot" style="background: #e67e22;"></span>
+                        <span class="color-dot" style="background: #c0392b;"></span>
+                    </div>
+                    <p class="livery-description">Warm golden-orange with Spanish-inspired patterns.</p>
+                    <div class="livery-tags">
+                        <span class="tag">Traditional</span>
+                        <span class="tag">Warm</span>
+                    </div>
+                    <div class="livery-stats-mini">
+                        <span>📸 198 Photos</span>
+                        <span>⭐ Uncommon</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Livery Design Elements -->
+    <section class="content-section">
+        <h2 class="section-title">Common Design Elements</h2>
+        <div class="design-elements">
+            <div class="element-card">
+                <div class="element-icon">🎨</div>
+                <h3>Color Schemes</h3>
+                <p>Most companies use 2-4 primary colors that represent their brand identity. Bold, contrasting colors help buses stand out on highways.</p>
+            </div>
+            <div class="element-card">
+                <div class="element-icon">✨</div>
+                <h3>Graphics & Patterns</h3>
+                <p>Stripes, waves, geometric patterns, and custom graphics add visual interest and movement to bus designs.</p>
+            </div>
+            <div class="element-card">
+                <div class="element-icon">🏷️</div>
+                <h3>Company Names</h3>
+                <p>Bold typography displaying the company name, often with custom lettering styles and strategic placement.</p>
+            </div>
+            <div class="element-card">
+                <div class="element-icon">🎭</div>
+                <h3>Mascots & Symbols</h3>
+                <p>Some companies incorporate animals, shields, wings, or other symbolic elements into their liveries.</p>
+            </div>
+            <div class="element-card">
+                <div class="element-icon">💫</div>
+                <h3>Reflective Materials</h3>
+                <p>Reflective strips and materials enhance safety while adding shimmer and visual appeal, especially at night.</p>
+            </div>
+            <div class="element-card">
+                <div class="element-icon">🌟</div>
+                <h3>Special Editions</h3>
+                <p>Limited edition liveries for anniversaries, special events, or promotional campaigns create collector-worthy buses.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Livery Evolution -->
+    <section class="content-section">
+        <div class="content-box">
+            <h2>The Evolution of Bus Liveries in Kenya</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">1980s-1990s</div>
+                    <div class="timeline-content">
+                        <h4>Basic Designs</h4>
+                        <p>Simple single or two-color schemes with basic company names. Functionality over aesthetics.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2000s</div>
+                    <div class="timeline-content">
+                        <h4>Brand Identity Emerges</h4>
+                        <p>Companies began developing distinct color palettes and logos. Competition drove design innovation.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2010s</div>
+                    <div class="timeline-content">
+                        <h4>Bold & Creative</h4>
+                        <p>Introduction of complex patterns, gradients, and artistic designs. Liveries become marketing tools.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2020s</div>
+                    <div class="timeline-content">
+                        <h4>Modern Era</h4>
+                        <p>Premium designs, custom names, special editions. Buses as moving art galleries and brand ambassadors.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spotting Tips -->
+    <section class="content-section">
+        <div class="content-box">
+            <h2>Tips for Photographing Liveries</h2>
+            <div class="tips-grid">
+                <div class="tip-item">
+                    <h4>🌞 Best Lighting</h4>
+                    <p>Photograph during golden hour or on overcast days to capture true colors without harsh shadows.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>📐 Full Bus Shots</h4>
+                    <p>Capture the entire side profile to show the complete livery design from front to back.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>🔍 Detail Shots</h4>
+                    <p>Close-ups of logos, patterns, and unique design elements add depth to your portfolio.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>🎬 Multiple Angles</h4>
+                    <p>Front three-quarter, side profile, and rear views showcase different aspects of the design.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>🧼 Clean Buses</h4>
+                    <p>Freshly washed buses show liveries at their best. Early morning departures often feature clean buses.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>🌆 Context Matters</h4>
+                    <p>Include environment when relevant - coastal buses at the beach, highland buses in scenic areas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Document Kenya's Bus Liveries</h2>
+            <p>Join KBSA and help us build the most comprehensive archive of Kenya's bus designs!</p>
+            <a href="join.html" class="btn btn-primary btn-large">Join KBSA Today ›</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="about.html">About</a>
+                <a href="ethics.html">Spotting Ethics</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms of Use</a>
+            </div>
+            
+            <div class="social-links">
+                <div class="social-icon social-facebook">f</div>
+                <div class="social-icon social-instagram">📷</div>
+                <div class="social-icon social-twitter">🐦</div>
+                <div class="social-icon social-email">✉</div>
+            </div>
+
+            <div class="copyright">
+                © 2024 Kenya Bus Spotters Association. All rights reserved.
+            </div>
+        </footer>
+
+    <style>
+        /* Liveries page specific styles */
+        .livery-stats {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 30px;
+            gap: 20px;
+        }
+
+        .livery-stat {
+            text-align: center;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            flex: 1;
+        }
+
+        .stat-number {
+            font-size: 42px;
+            font-weight: bold;
+            color: #d32f2f;
+            margin-bottom: 8px;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .livery-filter {
+            display: flex;
+            gap: 20px;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .livery-filter .filter-group {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .livery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .livery-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .livery-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .livery-image {
+            height: 200px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .livery-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .livery-badge.special {
+            background: #ffd700;
+            color: #2a2a2a;
+        }
+
+        .livery-badge.popular {
+            background: #4caf50;
+            color: white;
+        }
+
+        .livery-badge.new {
+            background: #2196f3;
+            color: white;
+        }
+
+        .livery-details {
+            padding: 25px;
+        }
+
+        .livery-details h3 {
+            font-size: 22px;
+            margin-bottom: 8px;
+            color: #2a2a2a;
+        }
+
+        .company-name {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .livery-colors {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .color-dot {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            border: 2px solid #fff;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .livery-description {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .livery-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .tag {
+            background: #f0f0f0;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 11px;
+            font-weight: 600;
+            color: #666;
+        }
+
+        .livery-stats-mini {
+            display: flex;
+            justify-content: space-between;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+            font-size: 13px;
+            color: #999;
+        }
+
+        /* Design Elements */
+        .design-elements {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .element-card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .element-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+        }
+
+        .element-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .element-card h3 {
+            font-size: 18px;
+            margin-bottom: 12px;
+            color: #2a2a2a;
+        }
+
+        .element-card p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* Timeline */
+        .timeline {
+            position: relative;
+            padding: 30px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(to bottom, #d32f2f, #b71c1c);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            flex-direction: row;
+        }
+
+        .timeline-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .timeline-year {
+            flex: 0 0 120px;
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #d32f2f;
+            background: white;
+            padding: 10px;
+            border-radius: 8px;
+            border: 3px solid #d32f2f;
+            z-index: 1;
+        }
+
+        .timeline-content {
+            flex: 1;
+            background: #f9f9f9;
+            padding: 20px 25px;
+            border-radius: 8px;
+            margin: 0 30px;
+        }
+
+        .timeline-content h4 {
+            font-size: 18px;
+            margin-bottom: 10px;
+            color: #2a2a2a;
+        }
+
+        .timeline-content p {
+            color: #666;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* Tips Grid */
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .tip-item {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #d32f2f;
+        }
+
+        .tip-item h4 {
+            font-size: 16px;
+            margin-bottom: 10px;
+            color: #2a2a2a;
+        }
+
+        .tip-item p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+            margin: 0;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .livery-grid {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            }
+
+            .design-elements {
+                grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            }
+
+            .timeline::before {
+                left: 30px;
+            }
+
+            .timeline-item,
+            .timeline-item:nth-child(even) {
+                flex-direction: row;
+            }
+
+            .timeline-year {
+                flex: 0 0 80px;
+                font-size: 14px;
+                margin-left: 0;
+            }
+
+            .timeline-content {
+                margin-left: 20px;
+                margin-right: 0;
+            }
+
+            .livery-stats {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .livery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .livery-filter {
+                flex-direction: column;
+            }
+
+            .tips-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .design-elements {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+</html>
